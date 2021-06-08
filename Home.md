@@ -1,0 +1,3 @@
+Welcome to the pd-osci wiki!
+
+I'm going to host documentation for the library here. Hopefully, I will also start including some tutorials on how to use the library. We shall see how far I get. I might even have the help patches link to the GitHub wiki...
